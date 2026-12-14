@@ -10,10 +10,12 @@
   },
   "private": true,
   "dependencies": {
+    "@angular/cdk": "^22.3.2",
     "@angular/common": "^22.3.0",
     "@angular/compiler": "^22.3.0",
     "@angular/core": "^22.3.0",
     "@angular/forms": "^22.3.0",
+    "@angular/material": "^22.3.2",
     "@angular/platform-browser": "^22.3.0",
     "@angular/router": "^22.3.0",
     "rxjs": "~7.8.0",
@@ -25,7 +27,16 @@
     "@angular/compiler-cli": "^22.3.0",
     "jsdom": "^31.0.0",
     "prettier": "^3.8.1",
+    "sass-embedded": "1.83.0",
     "typescript": "~6.0.2",
     "vitest": "^5.0.0"
+  },
+  "overrides": {
+    "sass-embedded": "1.83.0",
+    "sass-embedded-darwin-x64": "1.83.0"
+  },
+  "resolutions": {
+    "sass-embedded": "1.83.0",
+    "sass-embedded-darwin-x64": "1.83.0"
   }
 }
